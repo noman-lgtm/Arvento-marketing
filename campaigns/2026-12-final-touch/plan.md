@@ -7,10 +7,14 @@
 ## To do before launch
 
 - [ ] Add the pilot campaign's creatives and results (spend, clicks, messages, orders, best-selling scent)
-- [ ] Settle one spelling: **Darwaish** or **Derwaish** (the site uses both)
+- [x] Settle one spelling: **Derwaish**, matching the bottle label (fix the site's "Darwaish" spellings too)
 - [ ] Confirm whether cash on delivery is offered, and say so in ads
 - [ ] Decide whether to offer a sample/tester kit
 - [ ] Decide which bundles to sell (see "Gifting and bundles")
+
+## Creatives
+
+Five ad images and video scripts are ready: see [scripts.md](scripts.md).
 
 ## The range
 
@@ -18,7 +22,7 @@ All five are 50 ml men's Eau de Parfum and currently on sale.
 
 | Perfume | Character | Price (was) |
 |---|---|---|
-| **Darwaish** | Lemon and pink pepper, then oud, sandalwood and musk | Rs 2,999 (4,999) |
+| **Derwaish** | Lemon and pink pepper, then oud, sandalwood and musk | Rs 2,999 (4,999) |
 | **Titan** | Salty and solar, then leather, ambergris and pine resin | Rs 1,999 (3,999), the cheapest |
 | **Dynamic** | Bergamot and lavender, then ambroxan and vanilla | Rs 2,100 (3,500) |
 | **365** | Citrus and spice, then iris, leather and cacao | Rs 3,599 (5,999) |
@@ -44,14 +48,14 @@ styled-lifestyle angle.
 - End card: "Complete the look."
 
 ### 2. "Which Arvento are you?": one reel per scent
-- **Darwaish:** Nikkah, Jumma, family elders. Calm and dignified.
+- **Derwaish:** Nikkah, Jumma, family elders. Calm and dignified.
 - **Titan:** the baraat and night events. A bold entrance.
 - **Dynamic:** office, university, daytime. Fresh and confident.
 - **365:** your everyday signature scent.
 - **Signature:** dinners and big occasions. The premium pick.
 
 ### 3. Shaadi Season Scent Guide (carousel and Stories)
-- One scent per event: Mehndi → Dynamic, Baraat → Titan, Walima → Darwaish or Signature.
+- One scent per event: Mehndi → Dynamic, Baraat → Titan, Walima → Derwaish or Signature.
 - Show the matching Arvento outfit next to each bottle, so it sells the clothing too.
 
 ### 4. "Smell it through the screen"
